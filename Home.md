@@ -1,9 +1,9 @@
 # Tasks
-###[Alexandr](alexandr)
-###[Evgeny](evgeny)
+*###[Alexandr](alexandr)
+*###[Evgeny](evgeny)
 ***
 # Documentation
 ## Controllers
-###[Index](indexController)
+*###[Index](indexController)
 ## librarys
-###[Resourses](resoursesLibrary)
+*###[Resourses](resoursesLibrary)
