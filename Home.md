@@ -9,6 +9,10 @@
 ## Controllers
 * [Index](indexController)
 
+* [Error](errorController)
+
+* [Ajax](ajaxController)
+
 ## librarys
 * [Resourses](resoursesLibrary)
 
