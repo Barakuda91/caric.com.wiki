@@ -1,4 +1,5 @@
 # resourses
+Библиотека для работы с таблицами мануфактур и моделей. Списки моделей, марок и т.д..
 
 **getManufactureList** ( [ [ [ type _string_ ], makes _array_ = null ] , currentPage _int_ = 1 ] )
 
