@@ -1,4 +1,4 @@
-getManufactureList ( [ [ [ type string ], makes array = null ] , currentPage int = 1 ] )
+**getManufactureList** ( [ [ [ type string ], makes array = null ] , currentPage int = 1 ] )
 
 Возвращает список из таблицы manufacture (id, title, img_position)
 
