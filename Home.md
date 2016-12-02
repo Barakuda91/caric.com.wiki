@@ -7,9 +7,9 @@
 # Documentation
 
 ## Controllers
-* [Index](indexController)
+* [Index](indexController) - Main controller. Treats for the home page and everything connected with it. Authorization of users. Permissions.
 
-* [Error](errorController)
+* [Error](errorController) - Reply to posts for error handling.
 
 * [Ajax](ajaxController)
 
