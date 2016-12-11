@@ -20,4 +20,4 @@
 * [Resourses](resoursesLibrary)
 
 ## script.js методы
-* **log(mess)** в dev версии сайта (<body id="dev">) выводит сообщения в консоль.
+* **log(mess)** в dev версии сайта (body id="dev") выводит сообщения в консоль.
