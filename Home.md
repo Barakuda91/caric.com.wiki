@@ -1,5 +1,10 @@
-*
-RewriteEngine off
+<VirtualHost *:80>
+	ServerAdmin admin@caric.com
+	ServerName caric.com
+	ServerAlias www.caric.com
+    DocumentRoot /var/www/caric.com
+ 
+    RewriteEngine off
  
     <Location />
         RewriteEngine On
@@ -9,6 +14,7 @@ RewriteEngine off
         RewriteRule ^.*$ - [NC,L]
         RewriteRule ^.*$ /index.php [NC,L]
     </Location>
+</VirtualHost>
 
 
 ## Proccess
