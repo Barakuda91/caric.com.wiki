@@ -1,59 +1,51 @@
-CREATE TABLE IF NOT EXISTS `tires` (
-  `id` int(10) NOT NULL,
-  `wt` int(3) DEFAULT NULL COMMENT 'ширина шины в мм',
-  `ph` int(3) DEFAULT NULL COMMENT 'высота профиля в процентах',
-  `t_dia` int(3) DEFAULT NULL COMMENT 'диаметр шины',
-  `type` tinyint(1) NOT NULL COMMENT 'Тип шины'
-) ENGINE=InnoDB AUTO_INCREMENT=24 DEFAULT CHARSET=utf8 COMMENT='таблица шины';
+[production]
+phpSettings.display_startup_errors = 0
+phpSettings.display_errors = 0
+includePaths.library = APPLICATION_PATH "/../library"
+bootstrap.path = APPLICATION_PATH "/Bootstrap.php"
+bootstrap.class = "Bootstrap"
+appnamespace = "Application"
+resources.frontController.throwExceptions = 0
+resources.frontController.baseUrl = "http://caric.com"
+resources.frontController.controllerDirectory = APPLICATION_PATH "/controllers"
+resources.frontController.params.displayExceptions = 0
+resources.layout.layoutPath = APPLICATION_PATH "/layouts/scripts/"
+resources.view[] =
+resources.view.helperPath.My_Helper = APPLICATION_PATH "/views/helpers"
+resources.db.adapter = "MYSQLI"
+resources.db.params.host = "localhost"
+resources.db.params.username = "root"
 
---
--- Дамп данных таблицы `tires`
---
+;resources.db.params.password = ""
+resources.db.params.password = "1"
+resources.db.params.dbname = "db_caric_new"
+[staging : production]
 
-INSERT INTO `tires` (`id`, `wt`, `ph`, `t_dia`, `type`) VALUES
-(1, 155, 30, 12, 1),
-(2, 155, 30, 12, 1),
-(3, 155, 30, 12, 1),
-(4, 155, 30, 12, 1),
-(5, 155, 70, 12, 1),
-(6, 155, 70, 12, 1),
-(7, 155, 70, 12, 1),
-(8, 155, 70, 12, 1),
-(9, 155, 70, 12, 1),
-(10, 155, 70, 12, 1),
-(11, 155, 70, 12, 1),
-(12, 155, 70, 12, 1),
-(13, 155, 45, 12, 1),
-(14, 155, 30, 12, 1),
-(15, 155, 30, 12, 1),
-(16, 205, 40, 17, 3),
-(17, 225, 60, 17, 3),
-(18, 165, 60, 16, 3),
-(19, 185, 55, 20, 3),
-(20, 195, 70, 19, 1),
-(21, 265, 40, 17, 3),
-(22, 155, 30, 12, 2),
-(23, 205, 65, 12, 3);
+[testing : production]
+phpSettings.display_startup_errors = 1
+phpSettings.display_errors = 1
 
---
--- Индексы сохранённых таблиц
---
+[development : production]
+phpSettings.display_startup_errors = 1
+phpSettings.display_errors = 1
+includePaths.library = APPLICATION_PATH "/../library"
+bootstrap.path = APPLICATION_PATH "/Bootstrap.php"
+bootstrap.class = "Bootstrap"
+appnamespace = "Application"
+resources.frontController.throwExceptions = 1
+resources.frontController.baseUrl = "http://caric.com"
+resources.frontController.controllerDirectory = APPLICATION_PATH "/controllers"
+resources.frontController.params.displayExceptions = 1
+resources.layout.layoutPath = APPLICATION_PATH "/layouts/scripts/"
+resources.view[] =
+resources.view.helperPath.My_Helper = APPLICATION_PATH "/views/helpers"
+resources.db.adapter = "MYSQLI"
+resources.db.params.host = "localhost"
+resources.db.params.username = "root"
 
---
--- Индексы таблицы `tires`
---
-ALTER TABLE `tires`
-  ADD PRIMARY KEY (`id`);
-
---
--- AUTO_INCREMENT для сохранённых таблиц
---
-
---
--- AUTO_INCREMENT для таблицы `tires`
---
-ALTER TABLE `tires`
-  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT,AUTO_INCREMENT=24;
+;resources.db.params.password = ""
+resources.db.params.password = "1"
+resources.db.params.dbname = "db_caric_new"
 
 ______________________________________________________________
 
